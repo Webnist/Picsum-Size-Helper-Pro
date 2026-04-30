@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f8fb;
+  color: #1f2937;
+}
+.popup {
+  width: 380px;
+  padding: 16px;
+}
+.title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+.description {
+  margin: 0 0 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #6b7280;
+}
+.panel {
+  margin-bottom: 14px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+.section-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.field {
+  margin-bottom: 14px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+select, input[type="number"], input[type="text"] {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background: #fff;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.checkbox input {
+  margin: 0;
+  width: auto;
+}
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+.actions .button.tertiary {
+  grid-column: 1 / -1;
+}
+.button {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.button.primary {
+  background: #111827;
+  color: #fff;
+}
+.button.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+.button.tertiary {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.preview {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+.preview-label {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+.preview code {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  word-break: break-all;
+  color: #111827;
+}
+.note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: #6b7280;
+}

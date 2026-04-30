@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Picsum Size Helper Pro",
+  "version": "1.7.0",
+  "description": "picsum.photos のURLを keep / override / clear で柔軟に変換できる Chrome 拡張",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://picsum.photos/*",
+    "http://picsum.photos/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
